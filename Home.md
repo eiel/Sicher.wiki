@@ -12,8 +12,8 @@
 お客さんよりもはやく落ちたことに気づき、迅速に復旧したい。
 
 * [サイトの死活監視を行いたい](https://github.com/eiel/Sicher/issues/1)
-* インスタンスの生存時間を調整したい
-* 監視サイトを設定したい
+* [インスタンスの生存時間を調整したい](https://github.com/eiel/Sicher/issues/3)
+* [監視サイトを設定したい](https://github.com/eiel/Sicher/issues/2)
 * APIのアクセス制限をしたい
 * ChatWorkへ通知したい
 * 改竄を検知したい
