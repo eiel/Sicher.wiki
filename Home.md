@@ -15,7 +15,7 @@
 * [インスタンスの生存時間を調整したい](https://github.com/eiel/Sicher/issues/3)
 * [監視サイトを設定したい](https://github.com/eiel/Sicher/issues/2)
 * [サイトの所有者を設定したい](https://github.com/eiel/Sicher/issues/4)
-* APIのアクセス制限をしたい
+* [APIのアクセス制限をしたい](https://github.com/eiel/Sicher/issues/5)
 * ChatWorkへ通知したい
 * 改竄を検知したい
 
