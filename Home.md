@@ -16,6 +16,7 @@
 * [監視サイトを設定したい](https://github.com/eiel/Sicher/issues/2)
 * [サイトの所有者を設定したい](https://github.com/eiel/Sicher/issues/4)
 * [APIのアクセス制限をしたい](https://github.com/eiel/Sicher/issues/5)
+* 通知が飛びすぎてしまう
 * ChatWorkへ通知したい
 * 改竄を検知したい
 
